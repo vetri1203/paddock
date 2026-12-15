@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" role="img" aria-labelledby="title desc">
+<title id="title">APEXON Motorsport Intelligence</title><desc id="desc">Geometric red apex mark and APEXON wordmark.</desc>
+<defs><linearGradient id="r" x1="0" x2="1"><stop stop-color="#ff4b45"/><stop offset="1" stop-color="#d90000"/></linearGradient></defs>
+<g transform="translate(18 22)">
+<path d="M8 112 74 8h35L47 112Z" fill="url(#r)"/>
+<path d="M66 112 132 8h35l-62 104Z" fill="#f2f5f8" opacity=".94"/>
+<path d="M124 112 190 8h35l-62 104Z" fill="url(#r)" opacity=".78"/>
+<path d="M5 128h160" stroke="#65717e" stroke-width="3"/>
+</g>
+<text x="255" y="91" fill="#f2f5f8" font-family="Arial,Helvetica,sans-serif" font-size="68" font-weight="800" letter-spacing="3">APEXON</text>
+<text x="259" y="126" fill="#e10600" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" letter-spacing="5">MOTORSPORT INTELLIGENCE</text>
+</svg>
